@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->foreignId('book_id')->constrained()->onDelete('cascade');
             $table->string('borrower_name', 255);
-            $table->timestamps('borrowed_at')->useCurrent();
-            $table->timestamps('returned_at')->nullable();
+            $table->timestamp('borrowed_at')->useCurrent();
+            $table->timestamp('returned_at')->nullable();
             $table->timestamps();
         });
     }
